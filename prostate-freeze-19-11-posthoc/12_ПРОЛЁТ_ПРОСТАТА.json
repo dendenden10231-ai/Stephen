@@ -1,0 +1,955 @@
+{
+  "сделано_utc": "2026-11-19T14:34:08Z",
+  "вход": {
+    "candidate": "enzalutamide",
+    "disease": "prostatic neoplasms",
+    "gene": "AR",
+    "bases_wave2": true,
+    "bases_wave3": true
+  },
+  "секунд": 79.7,
+  "карта_кодов_болезни": {
+    "state": "RAN",
+    "total": 4,
+    "terms": [
+      {
+        "term": "prostate cancer",
+        "platform_ids": [
+          "MONDO_0005159",
+          "MONDO_0008315"
+        ]
+      },
+      {
+        "term": "prostatic neoplasms",
+        "platform_ids": []
+      },
+      {
+        "term": "breast cancer",
+        "platform_ids": [
+          "MONDO_0004989",
+          "MONDO_0007254"
+        ]
+      }
+    ]
+  },
+  "статус": "SHOWABLE_WITH_FLAGS",
+  "флаги": [
+    "идентичность не определена (state=NOT_RUN)",
+    "F3: испытания одного спонсора считаются одним свидетельством"
+  ],
+  "отпечаток_квитанции": "4937f08d13c9f80ed51785f840d59a9f25e39edafe523a1bd4ede6b6a217c268",
+  "расход_usd": 0,
+  "вызовов_модели": 0,
+  "тело": {
+    "version": "dossier-0.1",
+    "input": {
+      "candidate": "enzalutamide",
+      "disease": "prostatic neoplasms",
+      "has_claim": false
+    },
+    "conflicts": [],
+    "sections": {
+      "identity": {
+        "state": "NOT_RUN",
+        "reason": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=enzalutam",
+        "disease_resolved": true,
+        "disease_resolution": {
+          "источник": "MeSH",
+          "статус": "OK",
+          "запрос": "descriptor=D011471",
+          "resolved": true,
+          "descriptor": "D011471",
+          "получено": 8,
+          "оставлено": 7
+        }
+      },
+      "novelty": {
+        "state": "KNOWN_IN_LITERATURE",
+        "receipts": [
+          {
+            "база": "PubMed",
+            "статус": "OK",
+            "запрос": "(\"enzalutamide\"[tiab] OR \"MDV3100\"[tiab] OR \"MDV-3100\"[tiab] OR \"MDV 3100\"[tiab] OR \"XTANDI\"[tiab] OR \"Enzalutamida\"[tiab] OR \"enzalutamidum\"[tiab] OR \"ASP9785\"[tiab] OR \"L02BB04\"[tiab] OR \"DTXCID301341329\"[tiab] OR \"805-022-1\"[tiab] OR \"Enzalutamide (MDV3100)\"[tiab] OR \"MDV3100 (Enzalutamide)\"[tiab] OR \"AR\"[tiab] OR \"DHTR\"[tiab] OR \"NR3C4\"[tiab] OR \"Androgen receptor\"[tiab] OR \"Dihydrotestosterone receptor\"[tiab]) AND (\"prostatic neoplasms\"[tiab] OR \"Cancer of Prostate\"[tiab] OR \"Cancer of the Prostate\"[tiab] OR \"Neoplasms, Prostate\"[tiab] OR \"Neoplasms, Prostatic\"[tiab] OR \"Prostate Cancer\"[tiab] OR \"Prostate Neoplasms\"[tiab] OR \"Prostatic Cancer\"[tiab])",
+            "найдено": 15164,
+            "примеры": [
+              "PMID:43053175",
+              "PMID:43051704",
+              "PMID:43050942",
+              "PMID:43050020",
+              "PMID:43043976"
+            ],
+            "отозвано": 40,
+            "ошибки": [],
+            "причина": ""
+          },
+          {
+            "база": "OpenAlex",
+            "статус": "OK",
+            "запрос": "(\"enzalutamide\" OR \"MDV3100\" OR \"MDV-3100\" OR \"MDV 3100\" OR \"XTANDI\" OR \"Enzalutamida\" OR \"enzalutamidum\" OR \"ASP9785\" OR \"L02BB04\" OR \"DTXCID301341329\" OR \"805-022-1\" OR \"Enzalutamide (MDV3100)\" OR \"MDV3100 (Enzalutamide)\" OR \"AR\" OR \"DHTR\" OR \"NR3C4\" OR \"Androgen receptor\" OR \"Dihydrotestosterone receptor\") AND (\"prostatic neoplasms\" OR \"Cancer of Prostate\" OR \"Cancer of the Prostate\" OR \"Neoplasms, Prostate\" OR \"Neoplasms, Prostatic\" OR \"Prostate Cancer\" OR \"Prostate Neoplasms\" OR \"Prostatic Cancer\")",
+            "найдено": 235231,
+            "примеры": [
+              "https://doi.org/10.5534/wjmh.180040",
+              "https://doi.org/10.1158/2159-8290.cd-13-0142",
+              "https://doi.org/10.1126/science.aah4307",
+              "https://doi.org/10.1093/nar/gkt921",
+              "https://doi.org/10.1111/bju.12415"
+            ],
+            "отозвано": 0,
+            "ошибки": [],
+            "причина": ""
+          },
+          {
+            "база": "Europe PMC (препринты, патенты)",
+            "статус": "OK",
+            "запрос": "(\"enzalutamide\" OR \"MDV3100\" OR \"MDV-3100\" OR \"MDV 3100\" OR \"XTANDI\" OR \"Enzalutamida\" OR \"enzalutamidum\" OR \"ASP9785\" OR \"L02BB04\" OR \"DTXCID301341329\" OR \"805-022-1\" OR \"Enzalutamide (MDV3100)\" OR \"MDV3100 (Enzalutamide)\" OR \"AR\" OR \"DHTR\" OR \"NR3C4\" OR \"Androgen receptor\" OR \"Dihydrotestosterone receptor\") AND (\"prostatic neoplasms\" OR \"Cancer of Prostate\" OR \"Cancer of the Prostate\" OR \"Neoplasms, Prostate\" OR \"Neoplasms, Prostatic\" OR \"Prostate Cancer\" OR \"Prostate Neoplasms\" OR \"Prostatic Cancer\") AND (SRC:PPR OR SRC:PAT)",
+            "найдено": 1323,
+            "примеры": [
+              "10.64898/2026.09.03.749302",
+              "10.64898/2026.10.03.756361",
+              "10.21203/rs.3.rs-10574100/v1",
+              "10.21203/rs.3.rs-11446928/v1",
+              "10.21203/rs.3.rs-10462224/v1"
+            ],
+            "отозвано": 0,
+            "ошибки": [],
+            "причина": ""
+          },
+          {
+            "база": "ClinicalTrials.gov",
+            "статус": "OK",
+            "запрос": "intr=enzalutamide OR MDV3100 OR MDV-3100 OR MDV 3100 OR XTANDI OR Enzalutamida OR enzalutamidum OR ASP9785 OR L02BB04 OR DTXCID301341329 OR 805-022-1 OR Enzalutamide (MDV3100) OR MDV3100 (Enzalutamide) OR AR OR DHTR OR NR3C4 OR Androgen receptor OR Dihydrotestosterone receptor; cond=prostatic neoplasms OR Cancer of Prostate OR Cancer of the Prostate OR Neoplasms, Prostate OR Neoplasms, Prostatic OR Prostate Cancer OR Prostate Neoplasms OR Prostatic Cancer",
+            "найдено": 558,
+            "примеры": [
+              "NCT06228053",
+              "NCT03523442",
+              "NCT05673109",
+              "NCT07832292",
+              "NCT03809000"
+            ],
+            "отозвано": 17,
+            "ошибки": [],
+            "причина": ""
+          }
+        ],
+        "evidence_state": "KNOWN_IN_LITERATURE",
+        "synonym_receipts": [
+          {
+            "источник": "PubChem",
+            "статус": "OK",
+            "запрос": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/enzalutamide/synonyms/JSON",
+            "resolved": true,
+            "cid": 15951529,
+            "получено": 102,
+            "оставлено": 12
+          },
+          {
+            "источник": "MeSH",
+            "статус": "OK",
+            "запрос": "descriptor=D011471",
+            "resolved": true,
+            "descriptor": "D011471",
+            "получено": 8,
+            "оставлено": 7
+          },
+          {
+            "источник": "UniProt",
+            "статус": "OK",
+            "запрос": "gene_exact:AR AND organism_id:9606 AND reviewed:true",
+            "resolved": true,
+            "accession": "P10275",
+            "получено": 6,
+            "оставлено": 4
+          }
+        ],
+        "candidate_terms": [
+          "enzalutamide",
+          "MDV3100",
+          "MDV-3100",
+          "MDV 3100",
+          "XTANDI",
+          "Enzalutamida",
+          "enzalutamidum",
+          "ASP9785",
+          "L02BB04",
+          "DTXCID301341329",
+          "805-022-1",
+          "Enzalutamide (MDV3100)",
+          "MDV3100 (Enzalutamide)",
+          "AR",
+          "DHTR",
+          "NR3C4",
+          "Androgen receptor",
+          "Dihydrotestosterone receptor"
+        ],
+        "disease_terms": [
+          "prostatic neoplasms",
+          "Cancer of Prostate",
+          "Cancer of the Prostate",
+          "Neoplasms, Prostate",
+          "Neoplasms, Prostatic",
+          "Prostate Cancer",
+          "Prostate Neoplasms",
+          "Prostatic Cancer"
+        ],
+        "clinical_failures": [
+          {
+            "nct": "NCT03531827",
+            "статус": "TERMINATED",
+            "причина": "Study was closed for toxicity."
+          },
+          {
+            "nct": "NCT03690141",
+            "статус": "TERMINATED",
+            "причина": "Terminated early due to a lack of efficacy."
+          },
+          {
+            "nct": "NCT04191096",
+            "статус": "TERMINATED",
+            "причина": "The study stopped due to futility"
+          },
+          {
+            "nct": "NCT03834493",
+            "статус": "TERMINATED",
+            "причина": "The study stopped due to futility"
+          },
+          {
+            "nct": "NCT05075577",
+            "статус": "TERMINATED",
+            "причина": "Study was terminated early due to a lack of improved efficacy."
+          },
+          {
+            "nct": "NCT04179864",
+            "статус": "TERMINATED",
+            "причина": "The study was terminated early as Sponsor decided to discontinue the development of tazemetostat in metastatic castration resistant prostate cancer and the primary endpoint was not met for this study. There were no safety concerns."
+          },
+          {
+            "nct": "NCT04631601",
+            "статус": "TERMINATED",
+            "причина": "Amgen made a business decision to discontinue all AMG 160 clinical trials. This decision is not related to safety."
+          }
+        ],
+        "unavailable": [],
+        "numbers": [
+          {
+            "name": "bases_answered",
+            "value": 4,
+            "computed_by": "проверка_новизны.проверить"
+          }
+        ]
+      },
+      "mechanism": {
+        "state": "SIGN_OK",
+        "sign": 1,
+        "sign_state": "SIGN_SINGLE_SOURCE",
+        "mechanisms": [],
+        "action_type_conflict": null,
+        "unavailable": [],
+        "numbers": []
+      },
+      "evidence": {
+        "state": "NOT_RUN",
+        "reason": "нет утверждения или функции расследования: датчику чисел нечего сверять"
+      },
+      "trials": {
+        "state": "RAN",
+        "items": [
+          {
+            "id": "NCT06228053",
+            "sponsor": "Syntrix Biosystems, Inc.",
+            "phase": "PHASE2",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT03809000",
+            "sponsor": "RTOG Foundation, Inc.",
+            "phase": "PHASE2",
+            "status": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "id": "NCT02057939",
+            "sponsor": "Duke University",
+            "phase": "PHASE2",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT04363164",
+            "sponsor": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+            "phase": "PHASE2",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT02429193",
+            "sponsor": "University Health Network, Toronto",
+            "phase": "PHASE2",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT07611110",
+            "sponsor": "AstraZeneca",
+            "phase": "PHASE3",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT06734130",
+            "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+            "phase": "PHASE2",
+            "status": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "id": "NCT07802704",
+            "sponsor": "GlaxoSmithKline",
+            "phase": "PHASE3",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT02452008",
+            "sponsor": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+            "phase": "PHASE2",
+            "status": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "id": "NCT03395197",
+            "sponsor": "Pfizer",
+            "phase": "PHASE3",
+            "status": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "id": "NCT02294461",
+            "sponsor": "Astellas Pharma Inc",
+            "phase": "PHASE3",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT06991556",
+            "sponsor": "Novartis Pharmaceuticals",
+            "phase": "PHASE2",
+            "status": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "id": "NCT06499870",
+            "sponsor": "Sean Sachdev",
+            "phase": "PHASE2",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT06126731",
+            "sponsor": "Institute of Cancer Research, United Kingdom",
+            "phase": "PHASE1/PHASE2",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT02034552",
+            "sponsor": "Bayer",
+            "phase": "PHASE2",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT01995513",
+            "sponsor": "Pfizer",
+            "phase": "PHASE4",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT03753243",
+            "sponsor": "Mark Garzotto, MD",
+            "phase": "PHASE2",
+            "status": "RECRUITING"
+          },
+          {
+            "id": "NCT03124615",
+            "sponsor": "Macquarie University, Australia",
+            "phase": "PHASE2",
+            "status": "UNKNOWN"
+          },
+          {
+            "id": "NCT04332744",
+            "sponsor": "MedSIR",
+            "phase": "PHASE2",
+            "status": "COMPLETED"
+          },
+          {
+            "id": "NCT05743621",
+            "sponsor": "Weill Medical College of Cornell University",
+            "phase": "PHASE1",
+            "status": "ACTIVE_NOT_RECRUITING"
+          }
+        ],
+        "icoi_first_trial": {
+          "status": "RAN",
+          "lead_sponsor_class": "INDUSTRY",
+          "int_type": "HIGH",
+          "trace_category": "FINANCIAL"
+        },
+        "stopped_for_clinical_reason": [],
+        "page_truncated": true,
+        "numbers": [
+          {
+            "name": "trials_on_page",
+            "value": 20,
+            "computed_by": "оркестратор_досье._испытания"
+          },
+          {
+            "name": "stopped_for_clinical_reason",
+            "value": 0,
+            "computed_by": "оркестратор_досье.остановленные_испытания"
+          }
+        ],
+        "raw_count": 20,
+        "independent_sponsors": 18,
+        "unknown_sponsor_count": 0
+      },
+      "law": {
+        "state": "NOT_RUN",
+        "reason": "закону нужны размерности величин: вход их не задаёт"
+      },
+      "bridge": {
+        "state": "NOT_RUN",
+        "reason": "мосту нужна фикстура: справочная секция, на статус не влияет",
+        "exploratory": true
+      }
+    },
+    "filters": {
+      "F1": {
+        "result": "FLAG",
+        "reason": "идентичность не определена (state=NOT_RUN)"
+      },
+      "F2": {
+        "result": "PASS",
+        "reason": ""
+      },
+      "F3": {
+        "result": "APPLIED",
+        "reason": "испытания одного спонсора считаются одним свидетельством",
+        "raw_count": 20,
+        "independent_sponsors": 18,
+        "unknown_sponsor_count": 0
+      },
+      "F4": {
+        "result": "PASS",
+        "reason": ""
+      },
+      "F5": {
+        "result": "PASS",
+        "reason": ""
+      }
+    },
+    "flags": [
+      "идентичность не определена (state=NOT_RUN)",
+      "F3: испытания одного спонсора считаются одним свидетельством"
+    ],
+    "status": "SHOWABLE_WITH_FLAGS",
+    "not_run": [
+      {
+        "section": "identity",
+        "reason": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=enzalutam"
+      },
+      {
+        "section": "evidence",
+        "reason": "нет утверждения или функции расследования: датчику чисел нечего сверять"
+      },
+      {
+        "section": "law",
+        "reason": "закону нужны размерности величин: вход их не задаёт"
+      },
+      {
+        "section": "bridge",
+        "reason": "мосту нужна фикстура: справочная секция, на статус не влияет"
+      }
+    ],
+    "cost_usd": 0,
+    "calibrated": false,
+    "receipt_sha256": "4937f08d13c9f80ed51785f840d59a9f25e39edafe523a1bd4ede6b6a217c268",
+    "forensics": {
+      "state": "NOT_RUN",
+      "reason": "свидетельств нет: форензике нечего сверять",
+      "role": "ADVISORY",
+      "in_receipt": false
+    },
+    "bases_wave2": {
+      "role": "ADVISORY",
+      "in_receipt": false,
+      "calibrated": false,
+      "state": "RAN",
+      "reason": null,
+      "bases": {
+        "open_targets": {
+          "state": "RAN",
+          "ensembl_id": "ENSG00000169083",
+          "symbol": "AR",
+          "hits_total": 8456,
+          "associations_count": 2796,
+          "top": [
+            {
+              "score": 0.8445555455628484,
+              "disease_id": "MONDO_0019154",
+              "disease_name": "androgen insensitivity syndrome"
+            },
+            {
+              "score": 0.819221409612056,
+              "disease_id": "MONDO_0010720",
+              "disease_name": "partial androgen insensitivity syndrome"
+            },
+            {
+              "score": 0.7993575389207007,
+              "disease_id": "MONDO_0008315",
+              "disease_name": "prostate cancer"
+            },
+            {
+              "score": 0.7424409268710273,
+              "disease_id": "MONDO_0010735",
+              "disease_name": "Kennedy disease"
+            },
+            {
+              "score": 0.7356210705080933,
+              "disease_id": "MONDO_0005159",
+              "disease_name": "prostate carcinoma"
+            }
+          ]
+        },
+        "gtopdb": {
+          "state": "RAN",
+          "targets": [
+            {
+              "target_id": 628,
+              "name": "Androgen receptor",
+              "abbreviation": null,
+              "type": "nhr",
+              "families": [
+                "3C. 3-Ketosteroid receptors"
+              ]
+            }
+          ],
+          "targets_count": 1
+        },
+        "pubchem_bioassay": {
+          "state": "RAN",
+          "aids_count": 1524,
+          "first_aid": 1788,
+          "assay": {
+            "aid": 1788,
+            "name": "Discovery of novel allosteric modulators of the M1 muscarinic receptor: Agonist Ancillary Activity",
+            "source": "Vanderbilt Screening Center for GPCRs, Ion Channels and Transporters",
+            "cid_active": 1,
+            "cid_probe": 0,
+            "targets_count": 62
+          }
+        },
+        "cellosaurus": {
+          "state": "NOT_RUN",
+          "reason": "клеточная линия не задана: Cellosaurus не вызывался"
+        },
+        "pharmacodb": {
+          "state": "NOT_RUN",
+          "reason": "клеточная линия не задана: PharmacoDB не вызывался"
+        }
+      },
+      "numbers": [
+        {
+          "name": "bases_called",
+          "value": 5,
+          "computed_by": "досье_кандидата.справка_второй_волны"
+        },
+        {
+          "name": "bases_ran",
+          "value": 3,
+          "computed_by": "досье_кандидата.справка_второй_волны"
+        },
+        {
+          "name": "open_targets_associations_count",
+          "value": 2796,
+          "computed_by": "реестры_мишеней.связи_open_targets"
+        },
+        {
+          "name": "gtopdb_targets_count",
+          "value": 1,
+          "computed_by": "реестры_мишеней.мишени_gtopdb"
+        },
+        {
+          "name": "pubchem_bioassay_aids_count",
+          "value": 1524,
+          "computed_by": "реестры_мишеней.сводка_pubchem_assay"
+        }
+      ]
+    },
+    "bases_wave3": {
+      "role": "ADVISORY",
+      "in_receipt": false,
+      "calibrated": false,
+      "state": "RAN",
+      "bases": {
+        "dgidb": {
+          "state": "OK",
+          "base": "dgidb",
+          "gene": "AR",
+          "conceptId": "hgnc:644",
+          "всего": 908,
+          "interactions": [
+            {
+              "drug": "APALUTAMIDE",
+              "score": 0.4125351060692011
+            },
+            {
+              "drug": "CLASCOTERONE",
+              "score": 0.2578344412932506
+            },
+            {
+              "drug": "DROMOSTANOLONE",
+              "score": 0.2578344412932506
+            },
+            {
+              "drug": "ENOBOSARM",
+              "score": 0.2062675530346005
+            },
+            {
+              "drug": "GLPG0492",
+              "score": 0.2062675530346005
+            },
+            {
+              "drug": "APC-100",
+              "score": 0.2062675530346005
+            },
+            {
+              "drug": "GALETERONE",
+              "score": 0.1804841089052754
+            },
+            {
+              "drug": "NANDROLONE DECANOATE",
+              "score": 0.1547006647759504
+            },
+            {
+              "drug": "DAROLUTAMIDE",
+              "score": 0.1547006647759504
+            },
+            {
+              "drug": "FLUOXYMESTERONE",
+              "score": 0.1031337765173003
+            }
+          ]
+        },
+        "clinvar": {
+          "state": "OK",
+          "base": "clinvar",
+          "gene": "AR",
+          "всего": 1289,
+          "variants": [
+            {
+              "uid": "5040502",
+              "accession": "VCV005040502",
+              "title": "NM_000044.6(AR):c.952A>G (p.Lys318Glu)"
+            },
+            {
+              "uid": "5038534",
+              "accession": "VCV005038534",
+              "title": "NM_000044.6(AR):c.176A>T (p.Gln59Leu)"
+            },
+            {
+              "uid": "5036773",
+              "accession": "VCV005036773",
+              "title": "NM_000044.6(AR):c.1762G>A (p.Ala588Thr)"
+            },
+            {
+              "uid": "5029066",
+              "accession": "VCV005029066",
+              "title": "NM_000044.6(AR):c.2662G>T (p.Val888Leu)"
+            },
+            {
+              "uid": "5029056",
+              "accession": "VCV005029056",
+              "title": "NM_000044.6(AR):c.112G>C (p.Gly38Arg)"
+            }
+          ]
+        },
+        "orcestra": {
+          "state": "OK",
+          "base": "orcestra",
+          "всего": 24,
+          "psets": [
+            {
+              "name": "UHNBreast_2019",
+              "doi": "10.5281/zenodo.7826860",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/UHNBreast_2019/datasets/PSet_UHNBreast.rds",
+              "dateCreated": "2020-06-24T14:39:26.588Z"
+            },
+            {
+              "name": "PDTX_2019",
+              "doi": "10.5281/zenodo.7826875",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/PDTX_2019/datasets/PSet_PDTXBreast.rds",
+              "dateCreated": "2022-01-07T00:00:00.000Z"
+            },
+            {
+              "name": "PRISM_2020",
+              "doi": "10.5281/zenodo.7826864",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/PRISM_2020/datasets/PSet_PRISM.rds",
+              "dateCreated": "2021-08-18T16:28:45.207Z"
+            },
+            {
+              "name": "gCSI_2019",
+              "doi": "10.5281/zenodo.7829857",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/gCSI_2019/datasets/PSet_gCSI2019.rds",
+              "dateCreated": "2021-06-11T21:58:16.390Z"
+            },
+            {
+              "name": "GRAY_2017",
+              "doi": "10.5281/zenodo.7826847",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GRAY_2017/datasets/PSet_GRAY2017.rds",
+              "dateCreated": "2021-02-23T14:39:26.588Z"
+            },
+            {
+              "name": "GDSC_2020(v2-8.2)",
+              "doi": "10.5281/zenodo.5787145",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GDSC_2020%28v2-8.2%29/datasets/GDSC2.rds",
+              "dateCreated": "2021-12-16T19:58:28.388Z"
+            },
+            {
+              "name": "FIMM_2016",
+              "doi": "10.5281/zenodo.7823755",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/FIMM_2016/datasets/PSet_FIMM.rds",
+              "dateCreated": "2020-06-24T14:39:26.588Z"
+            },
+            {
+              "name": "NCI60_2021",
+              "doi": "10.5281/zenodo.7893032",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/NCI60_2021/datasets/PSet_NCI60.rds",
+              "dateCreated": "2021-08-18T16:28:45.207Z"
+            },
+            {
+              "name": "GDSC_2020(v1-8.2)",
+              "doi": "10.5281/zenodo.7829915",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GDSC_2020%28v1-8.2%29/datasets/PSet_GDSC2020.rds",
+              "dateCreated": "2021-12-16T19:10:35.091Z"
+            },
+            {
+              "name": "CTRPv2_2015",
+              "doi": "10.5281/zenodo.7826870",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/CTRPv2_2015/datasets/PSet_CTRPv2.rds",
+              "dateCreated": "2020-06-24T14:39:26.588Z"
+            },
+            {
+              "name": "Tavor_2020",
+              "doi": "10.5281/zenodo.5979590",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/Tavor_2020/datasets/Tavor.rds",
+              "dateCreated": "2021-03-05T17:05:08.535Z"
+            },
+            {
+              "name": "BeatAML_2018",
+              "doi": "10.5281/zenodo.7829853",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/BeatAML_2018/datasets/PSet_BeatAML.rds",
+              "dateCreated": "2021-03-05T16:55:27.968Z"
+            },
+            {
+              "name": "CCLE_2015",
+              "doi": "10.5281/zenodo.3905461",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/CCLE_2015/datasets/CCLE.rds",
+              "dateCreated": "2020-06-24T14:39:26.588Z"
+            },
+            {
+              "name": "GBM_scr2",
+              "doi": "10.5281/zenodo.7829873",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GBM_2021/datasets/PSet_GBM_scr2.rds",
+              "dateCreated": "2022-01-07T00:00:00.000Z"
+            },
+            {
+              "name": "GBM_scr3",
+              "doi": "10.5281/zenodo.7829873",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GBM_2021/datasets/PSet_GBM_scr3.rds",
+              "dateCreated": "2022-01-07T00:00:00.000Z"
+            },
+            {
+              "name": "NCISarcoma_2015",
+              "doi": "",
+              "downloadLink": "",
+              "dateCreated": null
+            },
+            {
+              "name": "TCL38",
+              "doi": "10.5281/zenodo.14733210",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/TCL38/datasets/TCL38_PSet.RDS",
+              "dateCreated": "2024-11-20T14:46:07.030Z"
+            },
+            {
+              "name": "CCLE_2019",
+              "doi": "10.5281/zenodo.18759113",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/CCLE_2019/datasets/CCLE_PharmacoSet.RDS",
+              "dateCreated": "2025-12-08T14:46:07.030Z"
+            },
+            {
+              "name": "NCI60_2026",
+              "doi": "10.5281/zenodo.21043047",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/NCI60_2026/datasets/NCI60-2026_PSet.rds",
+              "dateCreated": "2025-06-26T14:46:07.030Z"
+            },
+            {
+              "name": "CTRPv2.1_2016",
+              "doi": "10.5281/zenodo.21794049",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/CTRPv2.1_2016/datasets/CTRPv2.1_PSet.rds",
+              "dateCreated": "2026-07-31T14:46:07.030Z"
+            },
+            {
+              "name": "GDSC²_Anchor",
+              "doi": "10.5281/zenodo.23921232",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GDSC%C2%B2_Anchor/datasets/GDSC_ANCHOR_PSet.rds",
+              "dateCreated": "2026-10-27T14:46:07.030Z"
+            },
+            {
+              "name": "GDSC²_Matrix",
+              "doi": "10.5281/zenodo.23921019",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/GDSC%C2%B2_Matrix/datasets/GDSC_MATRIX_PSet.rds",
+              "dateCreated": "2026-10-27T14:46:07.030Z"
+            },
+            {
+              "name": "NCI_ALMANAC",
+              "doi": "10.5281/zenodo.23920676",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/NCI_ALMANAC/datasets/NCI_ALMANAC_PSet.rds",
+              "dateCreated": "2026-10-27T14:46:07.030Z"
+            },
+            {
+              "name": "HMCL",
+              "doi": "10.5281/zenodo.23920418",
+              "downloadLink": "https://storage.googleapis.com/orcestra-published-assets/HMCL/datasets/HMCL_PSet.rds",
+              "dateCreated": "2026-10-27T14:46:07.030Z"
+            }
+          ]
+        },
+        "reactome": {
+          "state": "OK",
+          "base": "reactome",
+          "gene": "AR",
+          "всего": 10,
+          "pathways": [
+            {
+              "stId": "R-HSA-2559582",
+              "dbId": "2559582",
+              "name": "Senescence-Associated Secretory Phenotype (SASP)"
+            },
+            {
+              "stId": "R-HSA-5625886",
+              "dbId": "5625886",
+              "name": "Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3"
+            },
+            {
+              "stId": "R-HSA-8864260",
+              "dbId": "8864260",
+              "name": "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors"
+            },
+            {
+              "stId": "R-HSA-8940973",
+              "dbId": "8940973",
+              "name": "RUNX2 regulates osteoblast differentiation"
+            },
+            {
+              "stId": "R-HSA-9616222",
+              "dbId": "9616222",
+              "name": "Transcriptional regulation of granulopoiesis"
+            },
+            {
+              "stId": "R-HSA-9639288",
+              "dbId": "9639288",
+              "name": "Amino acids regulate mTORC1"
+            },
+            {
+              "stId": "R-HSA-9711097",
+              "dbId": "9711097",
+              "name": "Cellular response to starvation"
+            },
+            {
+              "stId": "R-HSA-9918440",
+              "dbId": "9918440",
+              "name": "Defective visual phototransduction due to RDH12 loss of function"
+            },
+            {
+              "stId": "R-HSA-9968295",
+              "dbId": "9968295",
+              "name": "Somatic hypermutation of immunoglobulin genes by error-prone mismatch repair (MMR)"
+            },
+            {
+              "stId": "R-HSA-9968297",
+              "dbId": "9968297",
+              "name": "Somatic hypermutation of immunoglobulin genes by error-prone base excision repair (BER)"
+            }
+          ]
+        },
+        "alphafold": {
+          "state": "OK",
+          "base": "alphafold",
+          "gene": "AR",
+          "uniprot": "P10275",
+          "modelEntityId": "AF-P10275-F1",
+          "toolUsed": "AlphaFold Monomer v2.0 pipeline",
+          "latestVersion": 6,
+          "globalMetricValue": 57.25,
+          "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P10275-F1-model_v6.pdb"
+        },
+        "bindingdb": {
+          "state": "OK",
+          "base": "bindingdb",
+          "gene": "AR",
+          "uniprot": "P10275",
+          "всего": 590,
+          "threshold_nm": 10000,
+          "affinities": [
+            {
+              "monomerid": 50157823,
+              "smiles": "Cc1cc(-n2c(O)c3c(c2O)C2C=CC3CC2)ccc1Br",
+              "affinity_type": "Ki",
+              "affinity_nm": 0.01
+            },
+            {
+              "monomerid": 18161,
+              "smiles": "C[C@]12CCC(=O)C[C@@H]1CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@@H]4O)C",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.05
+            },
+            {
+              "monomerid": 50007587,
+              "smiles": "C[C@](O)(COc1ccc(F)cc1C#N)C(=O)N1CCc2c1cccc2C#N |r|",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.074
+            },
+            {
+              "monomerid": 50007598,
+              "smiles": "C[C@](O)(COc1ccc(Br)cc1F)C(=O)N1CCc2c1cccc2C#N |r|",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.11
+            },
+            {
+              "monomerid": 50427619,
+              "smiles": "COc1ccc2n(C(=O)c3ccc(Cl)cc3)c(CCC(=O)NS(C)(=O)=O)c(C)c2c1",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.14
+            },
+            {
+              "monomerid": 50427620,
+              "smiles": "COc1ccc2n(C(=O)c3ccc(Cl)cc3)c(CCC(O)=O)c(C)c2c1",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.15
+            },
+            {
+              "monomerid": 50180823,
+              "smiles": "OC(C1CC1)(c1ccc(C#N)c(c1)C(F)(F)F)C(F)(F)F",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.158489
+            },
+            {
+              "monomerid": 50238125,
+              "smiles": "Cc1c(ccc(c1Cl)C#N)N2CC[C@@H]([C@@H]2C)O",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.19
+            },
+            {
+              "monomerid": 50238125,
+              "smiles": "Cc1c(ccc(c1Cl)C#N)N2CC[C@@H]([C@@H]2C)O",
+              "affinity_type": "IC50",
+              "affinity_nm": 0.19
+            },
+            {
+              "monomerid": 18524,
+              "smiles": "c1cc2c(cc1N(CC(F)(F)F)CC(F)(F)F)C(=CC(=O)N2)C(F)(F)F",
+              "affinity_type": "EC50",
+              "affinity_nm": 0.2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

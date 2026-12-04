@@ -1,0 +1,16 @@
+3d8edd525497314f455c325c80955d9bfb12e7e444c005ff82a04323de8a380f      15450  corpus_prostate_19_11.py
+dc921c8b7efc6d07c602be16f9035f71923a0cb734eaba1ce6da4672a6f496ae     397593  14_КОРПУС_ПРОСТАТА.json
+47046fbf197754e7b5afa10685106224a0d1ab28e20f4b1b5084d3ddb324c230       4818  prelet_prostata.py
+2eb53c490ad27aa410b1a59925efbc606d41dd076ec1a40c397ee5f600fb002f      35036  12_ПРОЛЁТ_ПРОСТАТА.json
+08f2edb2fff204b0f53d61b9a3d692ba7f14835b9b43374d7f26c1bee81759be       4628  mesh_terms_19_11.py
+def5d83d68ef2b19e07be007a870133a6d528ba2f71a8ddfaf3130b252dc735c       3424  10_РЕЗОЛВЕР_БОЛЕЗНИ.json
+7496ef978a1e3a3a67076eb2c5e129b16c014ea4e09711b0b3bbff82ab1ebb48       3617  probe_all_sources_19_11.py
+3f7b4249194ae176759f5d1bb828327c6965a55cf475d6be9e089404ed3ca185        563  11_ЗОНД_ВСЕХ_БАЗ.json
+df3447e3f3f78c8587d9d6f73601cf29d38a40cb964a4fa3b7a4d81530a1c2a0       1983  revision_now.py
+eab2a8c19dbf06f754cbd70881e07f5fdf035c009320afcd9489dfacf901e9a4       4307  diff_sections_19_11.py
+3dcafa70081434950da333e3183f60086cba9b3e8fee6529874c1080b69802e4       9319  13_ПРОВЕРКА_СЧЁТЧИКОВ_И_БАЗ_19_11.md
+cd1c53a9322b3a807945bc091affcdedcb84828674ad300e84eef06857c15c79    1945269  AK_6_8_MERGED_v1_2_SAFE_FINAL.md
+d114fcb83e67cb491c659c6ead6bf65e8f6b63aaab3ead6dd00b9dd20a668de4      11179  AK_MASTER_PASSPORT.md
+406ef80b4c3a274b29bee4bd61a5174b952f406e30693d4365726ef17b0a56ea     355632  AK_MASTER_РЕЕСТР_ПО_МОДУЛЯМ.md
+0c2c5a6398604464554ae702f6633d68266570be48a9caa16e0e7aa9f9a28121  «содержимое корпуса без метки времени»
+кандидатов в корпусе: 30; по ярусам {'1': 9, '2': 39, '3': 1266}; исключено 3
