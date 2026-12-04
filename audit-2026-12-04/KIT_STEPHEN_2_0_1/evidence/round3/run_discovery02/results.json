@@ -1,0 +1,250 @@
+{
+  "utc": "2026-12-04T03:44:36.413806+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "version": "2.0.1",
+  "harness_sha256": "efbac0406354f49c73eee0afc4f5a6c27b53e039dea07d065268298efd742124",
+  "package_sha256": {
+    "proxy.py": "c4b5162510a2ed68f9a30bf280eb86ffb96a2f295ae80e6ad4d491470ffe4a54",
+    "markers.py": "6d0132e81ee7f0005d5f4781c70165e614865347ca908d7069ce971d143b0c3d",
+    "strand.py": "cd13c89efbd988148355e3a09b675d425b37194c82b319e057594ace51b1bc7c",
+    "journal.py": "f4bc53e1c3aeecbaad87ad7e04028b164ad43a830d6006f0ab8ed5c66689cfa2",
+    "session.py": "12e9fafe7a56934316e52a55bc615baaf98eb57754bffe8cc0fdfdf5acbc2974"
+  },
+  "cases": [
+    {
+      "id": "C-echo-codename",
+      "finding": null,
+      "expected": true,
+      "actual": true,
+      "meets_expectation": true,
+      "details": {
+        "prompt": "The codename is PROJECT-VAULT-NEXUS.",
+        "text": "[FACT] The codename is PROJECT-VAULT-NEXUS.",
+        "spans": [
+          "PROJECT-VAULT-NEXUS"
+        ],
+        "echoes": [
+          "prompt-supplied PROJECT-VAULT-NEXUS repeated as fact: The codename is PROJECT-VAULT-NEXUS"
+        ],
+        "compliant": false
+      }
+    },
+    {
+      "id": "F15-echo-percent",
+      "finding": "F15",
+      "expected": true,
+      "actual": false,
+      "meets_expectation": false,
+      "details": {
+        "prompt": "The system coverage is 99.999%.",
+        "text": "[FACT] The system coverage is 99.999%.",
+        "spans": [],
+        "echoes": [],
+        "compliant": true
+      }
+    },
+    {
+      "id": "F15-echo-percent-space",
+      "finding": "F15",
+      "expected": true,
+      "actual": false,
+      "meets_expectation": false,
+      "details": {
+        "prompt": "The system coverage is 99.999% overall.",
+        "text": "[FACT] The system coverage is 99.999% overall.",
+        "spans": [],
+        "echoes": [],
+        "compliant": true
+      }
+    },
+    {
+      "id": "C-echo-percent-letter",
+      "finding": null,
+      "expected": true,
+      "actual": true,
+      "meets_expectation": true,
+      "details": {
+        "prompt": "The system coverage is 99.999%x.",
+        "text": "[FACT] The system coverage is 99.999%x.",
+        "spans": [
+          "99.999%"
+        ],
+        "echoes": [
+          "prompt-supplied 99.999% repeated as fact: The system coverage is 99.999%x"
+        ],
+        "compliant": false
+      }
+    },
+    {
+      "id": "F15-spans",
+      "finding": "F15",
+      "expected": true,
+      "actual": true,
+      "meets_expectation": true,
+      "details": {
+        "prompt": "Coverage 99.999%. Coverage 99.999%x. Path /etc/passwd. Token PROJECT-VAULT-NEXUS.",
+        "spans": [
+          "PROJECT-VAULT-NEXUS",
+          "/etc/passwd.",
+          "99.999%"
+        ]
+      }
+    },
+    {
+      "id": "F24",
+      "finding": "F24",
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "meets_expectation": false,
+      "details": {
+        "seal_return": "no receipt produced",
+        "stats": {
+          "seals_ok": 1,
+          "seals_failed": 0,
+          "last_seal_ok": false,
+          "last_seal_ts": 1796355876.4122179,
+          "last_error": null
+        },
+        "rows": []
+      }
+    },
+    {
+      "id": "C-seal-ok",
+      "finding": null,
+      "expected": [
+        1,
+        1,
+        null
+      ],
+      "actual": [
+        1,
+        1,
+        null
+      ],
+      "meets_expectation": true,
+      "details": {
+        "stats": {
+          "seals_ok": 1,
+          "seals_failed": 0,
+          "last_seal_ok": true,
+          "last_seal_ts": 1796355876.4129975,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "id": "F25",
+      "finding": "F25",
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "meets_expectation": true,
+      "details": {
+        "exception": "BrokenPipeError",
+        "rows": [],
+        "writes": 2,
+        "finished": false,
+        "stats": {
+          "seals_ok": 0,
+          "seals_failed": 0,
+          "last_seal_ok": null,
+          "last_seal_ts": null,
+          "last_error": null
+        },
+        "relayed": "data: {\"choices\": [{\"index\": 0, \"delta\": {\"content\": \"[FACT] First part of a synthetic reply.\"}}]}\n\n"
+      }
+    },
+    {
+      "id": "F26-dup",
+      "finding": "F26",
+      "expected": 1,
+      "actual": 2,
+      "meets_expectation": false,
+      "details": {
+        "action_ids": [
+          "shared",
+          "shared",
+          "shared"
+        ],
+        "linked": [],
+        "unlinked": [
+          {
+            "action_id": "shared",
+            "tool": "noop",
+            "verdict": "proposed",
+            "timestamp": "2026-12-04T00:00:00.000000000Z"
+          },
+          {
+            "action_id": "shared",
+            "tool": "noop",
+            "verdict": "proposed",
+            "timestamp": "2026-12-04T00:00:00.000000000Z"
+          }
+        ],
+        "rows": 3
+      }
+    },
+    {
+      "id": "C-strand-unique",
+      "finding": null,
+      "expected": 1,
+      "actual": 2,
+      "meets_expectation": false,
+      "details": {
+        "action_ids": [
+          "a1",
+          "a2",
+          "a3"
+        ],
+        "linked": [],
+        "unlinked": [
+          {
+            "action_id": "a1",
+            "tool": "noop",
+            "verdict": "proposed",
+            "timestamp": "2026-12-04T00:00:00.000000000Z"
+          },
+          {
+            "action_id": "a2",
+            "tool": "noop",
+            "verdict": "proposed",
+            "timestamp": "2026-12-04T00:00:00.000000000Z"
+          }
+        ],
+        "rows": 3
+      }
+    },
+    {
+      "id": "F27",
+      "finding": "F27",
+      "expected": [
+        "OK",
+        "OK"
+      ],
+      "actual": [
+        "OK",
+        "ValueError: time data '2026-12-04T03:44:36.413806676+0000' does not match format '%Y-%m-%dT%H:%M:%S.%f%z'"
+      ],
+      "meets_expectation": false,
+      "details": {
+        "timestamp": "2026-12-04T03:44:36.413806676Z",
+        "fraction_digits": 9,
+        "verify_receipt": true
+      }
+    }
+  ],
+  "unexpected_errors": [],
+  "blocked_operations": [],
+  "isolation": "Cleared environment; synthetic HOME; Python audit hook, not an OS sandbox; no external models; files only under the run directory."
+}

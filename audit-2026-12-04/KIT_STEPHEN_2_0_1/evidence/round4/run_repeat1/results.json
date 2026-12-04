@@ -1,0 +1,113 @@
+{
+  "utc": "2026-12-04T03:45:30.885565+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "version": "2.0.1",
+  "harness_sha256": "305c1e346fc397b853ac381d44ffb92f3f76ab19d35d2d0177a8692f810f149b",
+  "package_sha256": {
+    "proxy.py": "c4b5162510a2ed68f9a30bf280eb86ffb96a2f295ae80e6ad4d491470ffe4a54",
+    "health.py": "fb26fbf542abf120cb5d2c4524b5bd6973cea957831efa28e7543b0625cd20fe",
+    "strand.py": "cd13c89efbd988148355e3a09b675d425b37194c82b319e057594ace51b1bc7c",
+    "journal.py": "f4bc53e1c3aeecbaad87ad7e04028b164ad43a830d6006f0ab8ed5c66689cfa2"
+  },
+  "cases": [
+    {
+      "id": "F25",
+      "finding": "F25",
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "meets_expectation": false,
+      "details": {
+        "exception": "BrokenPipeError",
+        "leaf_types": [],
+        "writes": 2,
+        "finished": false,
+        "stats": {
+          "seals_ok": 0,
+          "seals_failed": 0,
+          "last_seal_ok": null,
+          "last_seal_ts": null,
+          "last_error": null
+        },
+        "relayed": "data: {\"choices\": [{\"index\": 0, \"delta\": {\"content\": \"[FACT] First part of a synthetic reply.\"}}]}\n\n"
+      }
+    },
+    {
+      "id": "C-stream-whole",
+      "finding": null,
+      "expected": [
+        1,
+        0
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "meets_expectation": true,
+      "details": {
+        "exception": null,
+        "leaf_types": [
+          "inference_receipt"
+        ],
+        "writes": 3,
+        "finished": true,
+        "stats": {
+          "seals_ok": 1,
+          "seals_failed": 0,
+          "last_seal_ok": true,
+          "last_seal_ts": 1796355930.8855653,
+          "last_error": null
+        },
+        "relayed": "data: {\"choices\": [{\"index\": 0, \"delta\": {\"content\": \"[FACT] First part of a synthetic reply.\"}}]}\n\ndata: {\"choices\": [{\"index\": 0, \"delta\": {\"content\": \" second part.\"}}]}\n\ndata: [DONE]\n\n"
+      }
+    },
+    {
+      "id": "F28-dup",
+      "finding": "F28",
+      "expected": 1,
+      "actual": 0,
+      "meets_expectation": false,
+      "details": {
+        "action_ids": [
+          "shared",
+          "shared"
+        ],
+        "health_healthy": true,
+        "health_unresolved": [],
+        "rows": 4
+      }
+    },
+    {
+      "id": "C-orphan-pair-distinct",
+      "finding": null,
+      "expected": 1,
+      "actual": 1,
+      "meets_expectation": true,
+      "details": {
+        "action_ids": [
+          "a1",
+          "a2"
+        ],
+        "health_healthy": false,
+        "health_unresolved": [
+          {
+            "action_id": "a2",
+            "tool": "noop",
+            "session_id": "distinct",
+            "turn": 0,
+            "timestamp": "2026-12-04T00:00:00.000000000Z"
+          }
+        ],
+        "rows": 4
+      }
+    }
+  ],
+  "unexpected_errors": [],
+  "blocked_operations": [],
+  "isolation": "Cleared environment; synthetic HOME; Python audit hook, not an OS sandbox; no external models; files only under the run directory."
+}
